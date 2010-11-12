@@ -1,1 +1,3 @@
-See the Self website at:  "selflanguage.org":http://selflanguage.org
+This is the Official Self Wiki.
+
+Feel free to add useful or salacious Self information here!
