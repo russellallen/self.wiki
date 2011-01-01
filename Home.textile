@@ -6,4 +6,3 @@ This is a wiki, not Wikipedia. It is not official documentation, but an ongoing 
 
 So far, Josh Flowers has added his [[Thoughts On Creating The IRC Client]].
 
-[[Clean snapshot|Clean.snap]]
