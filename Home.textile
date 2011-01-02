@@ -4,5 +4,5 @@ Feel free to add useful or salacious Self information here!
 
 This is a wiki, not Wikipedia. It is not official documentation, but an ongoing conversation and is in flux. This is where your thoughts, reactions and grumbles go.
 
-So far, Josh Flowers has added his [[Thoughts On Creating The IRC Client]].
+So far, Josh Flowers has added his [[Thoughts On Creating The IRC Client|Thoughts On Creating The IRC Client (Day 1)]].
 
