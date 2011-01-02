@@ -63,3 +63,4 @@ Clicking on 'restart world Self 1' pulled up an almost identical window with a '
 
 [Note: Need to fees up to cheating here.  I didn't actually go to sleep, but played around with the ircBot for another half an hour, but I'm picking back up where I left off, even though I've peeked ahead.  I'll consciously go through a similar thought process.]
 
+[[Day 2|Thoughts On Creating The IRC Client (Day 2)]]
