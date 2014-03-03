@@ -6,12 +6,14 @@
 1. Open/run 'Clean.snap' using 'Self Control'
 
 ![Self 'shell' outliner.](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image1.png)
-
+![shell with evaluator present](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image2.png)
 ## Getting started
 1. Type '`globals`' (without the quotes) in the shell.
 1. Click the '**Get it**' button to make the 'globals' outliner to appear.
 1. Click the twisty (right pointing triangle) on the globals outliner to expand.
 1. Click the '_applications_' twisty to see what is loaded.  
+
+
 
 ## Loading a self file/application
 1. download the self repository from https://github.com/russellallen/self (download the zip file, or clone it to a convenient folder )
