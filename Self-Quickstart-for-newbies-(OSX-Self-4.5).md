@@ -5,6 +5,8 @@
 1. Launch 'Self Control'
 1. Open/run 'Clean.snap' using 'Self Control'
 
+![Self 'shell' outliner.](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image1.png)
+
 ## Getting started
 1. Type '`globals`' (without the quotes) in the shell.
 1. Click the '**Get it**' button to make the 'globals' outliner to appear.
@@ -22,7 +24,7 @@ This will load the webBrowser.self application.  If you open the 'globals' objec
 1. Click the twisty in the 'webServer' outliner.
 1. click the _tests_ twisty
 1. take a look at some examples
-1. click the [E] widget at the top-right of the webBrowser outliner to open a 'evaluation box'(TODO find out what this is called)
+1. click the [E] widget at the top-right of the webBrowser outliner to open a 'evaluator'
 1. Type `'http://www.google.com/' asURL getPageForUser`
 1. Click the '**Do it**' button
 At this point everything goes bad because this is not a modern web browser, and it apparently predates javascript :) and CSS.  Do not be sad. you have successfully loaded a _**Self**_ application and run it.
