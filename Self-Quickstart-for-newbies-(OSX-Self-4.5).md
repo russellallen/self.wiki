@@ -30,7 +30,8 @@ At this point everything goes bad because this is not a modern web browser, and 
 Big thanks to Russell Allen for his assistance today. His email below has some important pointers moving forward.
 
 
-----
+***
+
 On Monday, 3 March 2014, Russell Allen [via Self] <ml-node+s2190606n7572631h93@n2.nabble.com> wrote:
 Hi Stephen, 
 
