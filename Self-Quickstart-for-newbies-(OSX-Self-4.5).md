@@ -1,23 +1,23 @@
-# Install & start
+## Install & start
 1. Download the DMG installer
 1. Copy 'Self Control' to 'Applications' as indicated
 1. Copy 'Clean.snap' to your working directory (I have a folder in my home directory called 'Self')
 1. Launch 'Self Control'
 1. Open/run 'Clean.snap' using 'Self Control'
 
-# Getting started
+## Getting started
 1. Type '`globals`' (without the quotes) in the shell.
 1. Click the '**Get it**' button to make the 'globals' outliner to appear.
 1. Click the twisty (right pointing triangle) on the globals outliner to expand.
 1. Click the '_applications_' twisty to see what is loaded.  
 
-# Loading a self file/application
+## Loading a self file/application
 1. download the self repository from https://github.com/russellallen/self (download the zip file, or clone it to a convenient folder )
 1. In the shell type: `'_path/to_/webServer.self' runScript ` (with the quotes). probably ending something like `self/objects/applications/webBrowser/webBrowser.self`
 1. Click the '**Do it**' button
 This will load the webBrowser.self application.  If you open the 'globals' object, then open the applications twisty you should be able to see it at the end of the list of applications
 
-# Using an application
+## Using an application
 1. In the 'glabals' outliner click the [=]  widget  (little square with two horizontal lines) to the right of 'webServer' (remember to open '_applications_') to open the 'webServer' outliner.
 1. Click the twisty in the 'webServer' outliner.
 1. click the _tests_ twisty
