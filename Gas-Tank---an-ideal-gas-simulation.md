@@ -7,8 +7,10 @@ I'd already manually loaded idealGas.self, before I saw the helpful email from a
 1. copy idealGas.self from https://github.com/russellallen/self/tree/master/objects/ui2 to my machine
 1. `'/Users/spdegabrielle/Development/self/github/gasTank/idealGas.self' runScript` press `Do it`
 
+Normally you can just **start here**:
 
-1. in the shell type `gasTank` then press `Get it`
+1. in the shell type `gasTank` then press `Get it` to get the outliner
+1. middle-click(ctrl-click) the outliner and choose `Show Morph`
 1. 
 
 
