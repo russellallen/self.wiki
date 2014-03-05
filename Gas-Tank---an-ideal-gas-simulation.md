@@ -37,4 +37,4 @@ A good suggestion:
 > To add an atom do 'addAnAtom' in the evaluator and press 'Do It'. Do this multiple times. You can resize the morph by right clicking on it and choose 'resize'.
 >  
 > An exercise for you would be to create some buttons that do these method calls (start, stop, addAnAtom) when clicked. You can them embed those buttons in a row morph. Then embed that row morph and the gas tank in a column morph to get a single "Gas Tank" widget with controls.
- 
+I'm sure one of the videos on self show this  - does anyone know which one and at what time in the video it is shown?
