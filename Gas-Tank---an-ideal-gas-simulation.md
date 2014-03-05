@@ -1,6 +1,6 @@
 Hi, 
 
-this is how I loaded the module;
+This is how I loaded the module; skip this if you have the standard image.
 
 I'd already manually loaded idealGas.self, before I saw the helpful email from ardeujho. You shouldn't need to do this as it should already be in the image.  I leave it in in case you are using an image that doesn't include it.
 
@@ -11,6 +11,9 @@ Normally you can just **start here**:
 
 1. in the shell type `gasTank` then press `Get it` to get the outliner
 1. middle-click(ctrl-click) the outliner and choose `Show Morph`
+1. Press the “E” button on the outline to get an evaluator
+1. type `start` and press `Do it` to start running the gas tank. (you will get a square to place on the workspace, but any atoms bouncing around yet.)
+1. type `addAnAtom` and press `Do it` to add an atom. (Nice big fat been atom bounces around.)
 1. 
 
 
