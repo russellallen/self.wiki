@@ -11,7 +11,7 @@ this is how I loaded the module;
 ***
 
 
-> On Tue, Mar 4, 2014 at 10:20 AM, ardeujho <ardeujho@cd.pn> wrote:
+> On Tue, Mar 4, 2014 at 10:20 AM, ardeujho wrote:
 >  
 
 > Yes, it should be in the image. Look for 'gasTank'. You can do this from the 'Shell' in the Desktop UI by typing 'gasTank' and then pressing 'Get It'. This gives you an outliner for it. Middle click that and choose 'Show Morph'.
