@@ -4,3 +4,21 @@ this is how I loaded the module;
 
 1. copy idealGas.self from https://github.com/russellallen/self/tree/master/objects/ui2 to my machine
 1. `'/Users/spdegabrielle/Development/self/github/gasTank/idealGas.self' runScript` press `Do it`
+
+
+
+
+***
+
+
+> On Tue, Mar 4, 2014 at 10:20 AM, ardeujho <ardeujho@cd.pn> wrote:
+>  
+
+> Yes, it should be in the image. Look for 'gasTank'. You can do this from the 'Shell' in the Desktop UI by typing 'gasTank' and then pressing 'Get It'. This gives you an outliner for it. Middle click that and choose 'Show Morph'.
+>  
+> You'll see a rectangle outline on the desktop. From the outliner, press the 'E' in the top right of the outliner (it's the "^ E x' part) to get a shell for that object. In that type 'start' and press 'Do It' to start running the gas tank. you won't seen anything until you add an atom.
+>  
+> To add an atom do 'addAnAtom' in the evaluator and press 'Do It'. Do this multiple times. You can resize the morph by right clicking on it and choose 'resize'.
+>  
+> An exercise for you would be to create some buttons that do these method calls (start, stop, addAnAtom) when clicked. You can them embed those buttons in a row morph. Then embed that row morph and the gas tank in a column morph to get a single "Gas Tank" widget with controls.
+ 
