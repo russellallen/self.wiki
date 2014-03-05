@@ -16,6 +16,8 @@ Normally you can just **start here**:
 1. type `addAnAtom` and press `Do it` to add an atom. (Nice big fat been atom bounces around.)
 1. resize the morph by right clicking (cmd-Click on OSX) on it and choose 'resize' from the context menu.
 1. add more atoms as per step 5
+1. click the twisty on the gasTank outliner to see more methods
+1. try `removeAnAtom` and press `Do it` to remove an atom.
 
 A good suggestion: 
 > An exercise for you would be to create some buttons that do these method calls (start, stop, addAnAtom) when clicked. You can them embed those buttons in a row morph. Then embed that row morph and the gas tank in a column morph to get a single "Gas Tank" widget with controls.
