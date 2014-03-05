@@ -10,11 +10,16 @@ I'd already manually loaded idealGas.self, before I saw the helpful email from a
 Normally you can just **start here**:
 
 1. in the shell type `gasTank` then press `Get it` to get the outliner
-1. middle-click(ctrl-click) the outliner and choose `Show Morph`
+1. middle-click(ctrl-click on OSX) the outliner and choose `Show Morph`
 1. Press the “E” button on the outline to get an evaluator
 1. type `start` and press `Do it` to start running the gas tank. (you will get a square to place on the workspace, but any atoms bouncing around yet.)
 1. type `addAnAtom` and press `Do it` to add an atom. (Nice big fat been atom bounces around.)
-1. 
+1. resize the morph by right clicking (cmd-Click on OSX) on it and choose 'resize' from the context menu.
+1. add more atoms as per step 5
+
+A good suggestion: 
+> An exercise for you would be to create some buttons that do these method calls (start, stop, addAnAtom) when clicked. You can them embed those buttons in a row morph. Then embed that row morph and the gas tank in a column morph to get a single "Gas Tank" widget with controls.
+ 
 
 
 ***
