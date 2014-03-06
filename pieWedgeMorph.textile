@@ -13,7 +13,7 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 1.
 
 
-Add the following slots to the object:
+Add baseDrawOn
 
 	baseDrawOn: canvas = (| r. |
 		"X bug: zero span angle draws full circle!"
@@ -27,5 +27,7 @@ Add the following slots to the object:
 			Color: color.
 		self
 	).
+
+Add slot spanAngle
 
 	spanAngle = (  3.6 * percent ).
