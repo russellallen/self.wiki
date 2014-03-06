@@ -16,7 +16,7 @@ There are at least three ways to make a button. (are there more)
  
 ## 2. use `Create button` in the middle-button/opt-button (yellow) menu.
 A special menu item to create buttons. Who knew.
-
+I've made a quick youtube video: [Adding a button](http://youtu.be/KGYYpBar5yk)
  
 ## 3. use the core sampler to 'Yank it out' the Send button from the the middle-click/opt-click menu
 This way lets you use the `Send` button that is created when you middle-click/opt-click the method in the outliner. 
