@@ -1,4 +1,4 @@
-make a pieWedgeMorph, taken from the Self 4.1 tutorial
+Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 
 1. `New shell`
 1. `circleMorph copy` `Get it`
