@@ -4,9 +4,9 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 # `circleMorph copy` `Get it`
 # middle-click/menu-click 
 # pin the menu
-# Add slot `percent <- 33.0`
-# Add slot `startAngle <- 0`
-# Add slot `amount <- 10`
+# Add slot <pre><code>percent <- 33.0</code></pre>
+# Add slot <pre><code>startAngle <- 0</code></pre>
+# Add slot <pre><code>amount <- 10</code></pre>
 # `Show Morph` to show pie wedge morph. It is still a circle. Not a pie wedge. Yet.
 # right-click/blue-menu the morph 
 # click `Move to Own Window` (If you have a separate window, messing up the draw method won't crash the window you are developing in)
