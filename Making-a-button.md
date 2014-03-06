@@ -26,4 +26,4 @@ On Wed, Mar 5, 2014 at 9:50 PM, ardeujho wrote:
 > 4) Open an outliner for the button (right click, open outliner). Click the 'E' to get an evaluator. Run:
       'script: 'target addAnAtom'
  
-Now when you press the button it will call 'addAnAtom' on the target, that being the gas tank.
+> Now when you press the button it will call 'addAnAtom' on the target, that being the gas tank.
