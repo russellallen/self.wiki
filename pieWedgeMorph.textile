@@ -11,6 +11,7 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 # right-click/blue-menu the morph 
 # click `Move to Own Window` (If you have a separate window, messing up the draw method won't crash the window you are developing in)
 # Add baseDrawOn
+<pre><code>
 	baseDrawOn: canvas = (| r. |
 		"X bug: zero span angle draws full circle!"
 		percent = 0 ifTrue: [ ^self ]. 
@@ -23,6 +24,6 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 			Color: color.
 		self
 	).
+</code></pre>
 # Add slot spanAngle
 	spanAngle = (  3.6 * percent ).
-
