@@ -27,3 +27,11 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 </code></pre>
 # Add slot spanAngle
 <pre><code>	spanAngle = (  3.6 * percent ).</code></pre>
+# Add slot 
+<pre><code>baseContainsPt: p = (| v. angle. |
+	v: (p - center) xAxisReflect. "expect y to increase vertically"
+	angle: v thetaDegrees.
+	v r > radius ifTrue: [ ^false ].
+	(angle >= startAngle) && [angle <= (startAngle + spanAngle)]
+)</code></pre>
+# 
