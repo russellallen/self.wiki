@@ -10,7 +10,7 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 # `Show Morph` to show pie wedge morph. It is still a circle. Not a pie wedge. Yet.
 # right-click/blue-menu the morph 
 # click `Move to Own Window` (If you have a separate window, messing up the draw method won't crash the window you are developing in)
-# Add baseDrawOn
+# Add slot baseDrawOn
 <pre><code>
 	baseDrawOn: canvas = (| r. |
 		"X bug: zero span angle draws full circle!"
@@ -26,4 +26,4 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 	).
 </code></pre>
 # Add slot spanAngle
-	spanAngle = (  3.6 * percent ).
+<pre><code>	spanAngle = (  3.6 * percent ).</code></pre>
