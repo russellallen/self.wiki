@@ -1,6 +1,7 @@
-There are at least two ways to make a button. (are there more)
+There are at least three ways to make a button. (are there more)
 
 1. getting a button from the factory and giving it a method to call (details below)
+1. use `Create button` in the middle-button/opt-button (yellow) menu.
 1. use the core sampler to 'Yank it out' the Send button from the the middle-click/opt-click menu 
 
 ## 1. using the factory to add a button to the gasTank Morph
@@ -13,7 +14,11 @@ There are at least two ways to make a button. (are there more)
 1. type `script: 'target addAnAtom'`
 1. Click `Do it`
  
-## 2. use the core sampler to 'Yank it out' the Send button from the the middle-click/opt-click menu
+## 2. use `Create button` in the middle-button/opt-button (yellow) menu.
+A special menu item to create buttons. Who knew.
+
+ 
+## 3. use the core sampler to 'Yank it out' the Send button from the the middle-click/opt-click menu
 This way lets you use the `Send` button that is created when you middle-click/opt-click the method in the outliner. 
 1. middle-click/opt-click the method `addAnAtom` in the gasTank outliner
 1. left-click(click!) the beveled bar at the top of the menu to 'pin' it.
