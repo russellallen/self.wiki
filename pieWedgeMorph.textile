@@ -34,4 +34,5 @@ Make a pieWedgeMorph, taken from the Self 4.1 tutorial.
 	v r > radius ifTrue: [ ^false ].
 	(angle >= startAngle) && [angle <= (startAngle + spanAngle)]
 )</code></pre>
-# 
+# Add slot
+<pre><code>morphTypeName = 'pieWedgeMorph'</code></pre>
