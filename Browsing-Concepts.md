@@ -10,7 +10,7 @@ Objects in the Self 4.5 environment are represented as outliners, which can expa
 
 ![shell](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image1.png)
 
-In Self 4.5, outliners now sport three small buttons in the top-right-hand corner labeled “/\”, “E”, and “X”. These buttons summon the object’s parents, add an evaluator text region to the bottom of the outliner, and dismiss the outliner. Press the “E” button to get an evaluator.Type anExampleObject into the evaluator (it will already be selected) and hit the Get it button (or type metareturn on UNIX, or command-return on MacOS X):
+In Self 4.5, outliners now sport three small buttons in the top-right-hand corner labeled “/\”, “E”, and “X”. These buttons summon the object’s parents, add an evaluator text region to the bottom of the outliner, and dismiss the outliner. Press the “E” button to get an evaluator. Type `anExampleObject` into the evaluator (it will already be selected) and hit the Get it button (or type metareturn on UNIX, or command-return on MacOS X):
 
 ![Get It](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image2.png)
 
