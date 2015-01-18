@@ -1,3 +1,6 @@
+>This version of 'How to Program in Self' is taken from the Self Handbook at http://handbook.selflanguage.org/4.5/howtoprg.html
+>It references the original images, but has some small changes.
+
 ## Introduction
 
 The Self programming environment provides facilities for writing programs, and the transporter provides a way to save them as source files. Of all the parts of Self, the programming environment probably has the least research ambition in it. We simply needed to concentrate the innovation in other areas: language design, compiler technology, user interface. The Self programming environment strives to meet the high standard set by Smalltalk’s, but with a more concrete feels. The transporter, on the other hand, is somewhere in-between completely innovative research and dull development. It attempts to pull off a novel feat—programming live objects instead of text—and partially succeeds. Its novelty lies in its view of programs as collections of slots, not objects or classes, and its extraction of the programmer’s intentions from a web of live objects.
@@ -14,11 +17,11 @@ In Self 4.5, outliners now sport three small buttons in the top-right-hand corne
 
 ![Get It](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image2.png)
 
-in case you are using an image that doesn't include it.
-
-1. save a copy of https://github.com/russellallen/self/blob/master/objects/misc/programmingExamples.self
-1. type into the shell `'/download/path/here/programmingExamples.self' runScript` 
-1. press `Do it`
+>in case you are using an image that doesn't include it.
+>
+>1. save a copy of https://github.com/russellallen/self/blob/master/objects/misc/programmingExamples.self
+>1. type into the shell `'/download/path/here/programmingExamples.self' runScript` 
+>1. press `Do it`
 
 The result object appears in your “hand” raised above the screen as if you were dragging it with the left button. Just click the button to set it down.
 
