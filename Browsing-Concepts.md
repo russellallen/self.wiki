@@ -14,6 +14,12 @@ In Self 4.5, outliners now sport three small buttons in the top-right-hand corne
 
 ![Get It](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image2.png)
 
+in case you are using an image that doesn't include it.
+
+1. save a copy of https://github.com/russellallen/self/blob/master/objects/misc/programmingExamples.self
+1. type into the shell `'/download/path/here/programmingExamples.self' runScript` 
+1. press `Do it`
+
 The result object appears in your “hand” raised above the screen as if you were dragging it with the left button. Just click the button to set it down.
 
 ![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image3.png)
