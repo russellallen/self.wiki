@@ -37,7 +37,7 @@ Left-click on the triangle [1] to expand the object and see more information:
 
 ![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image4.png)
 
-Now it shows a summary of modules containing the slots in this object (just programmingExamples here), four slots, and a category containing more slots, although those slots are not shown yet.
+Now it shows a summary of modules containing the slots in this object (just `programmingExamples` here), four slots, and a category containing more slots, although those slots are not shown yet.
 
 ## Categories
 
