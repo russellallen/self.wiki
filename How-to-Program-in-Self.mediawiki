@@ -11,7 +11,7 @@ Since Self 4.0, the environment has evolved a little—mostly in the form of new
 
 ## Introducing the Outliner
 
-Objects in the Self 4.5 environment are represented as outliners, which can expand to show increasing levels of detail. One of these objects has been designed to provide a convenient context for typed-in commands, and so it is called the shell. If the shell is not already present on your screen, you can summon it by pressing the middle mouse button on the background and selecting shell.
+Objects in the Self 4.5 environment are represented as _outliners_, which can expand to show increasing levels of detail. One of these objects has been designed to provide a convenient context for typed-in commands, and so it is called the shell. If the shell is not already present on your screen, you can summon it by pressing the middle mouse button on the background and selecting shell.
 
 ![shell](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image1.png)
 
