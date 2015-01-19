@@ -28,3 +28,11 @@ The result object appears in your “hand” raised above the screen as if you w
 ![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image3.png)
 
 As with most other things on the Self screen, the left button picks it up and moves it. (For buttons and other things that use left-button for other purposes, you can grab them with marquee selection (really the carpet morph in Self) or with the “Grab” item on the right-button menu.)
+
+##Expand and Collapse
+
+Left-click on the triangle [1] to expand the object and see more information:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image4.png)
+
+Now it shows a summary of modules containing the slots in this object (just programmingExamples here), four slots, and a category containing more slots, although those slots are not shown yet.
