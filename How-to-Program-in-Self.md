@@ -38,3 +38,35 @@ Left-click on the triangle [1] to expand the object and see more information:
 ![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image4.png)
 
 Now it shows a summary of modules containing the slots in this object (just programmingExamples here), four slots, and a category containing more slots, although those slots are not shown yet.
+
+## Categories
+
+Clicking the top triangle now would collapse this object outliner, but instead look inside the category by clicking its triangle:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image5.png)
+And, one more click expands the subcategory:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image6.png)
+
+## Slots
+
+The little icons on the right edges of the slots reveal the type of slot: methodslot for a method slot (a slot containing a method), constantslot for a constant slot (a slot containing a data object), and assignableslot for an assignable slot (a pair of slots containing a data object and the assignment primitive). In order to save space, the data slot and its corresponding assignment slot are lumped together. (In other words in addition to the visible slot named aCategorizedVariable containing 17, there is another, invisible slot named aCategorizedVariable: containing the assignment primitive.)
+
+To look at the object contained in a data (constant or assignable) slot, just click on its icon. But if the slot is a method, clicking its icon opens up a text editor on its source. For example, clicking on the icon at the right of the whoAmI box opens a text editor displaying its source (and typing control- L widens the object to show all the text in the selected window):
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image7.png)
+
+## Text Editors
+
+The background of the editor is lighter than the outliner as a whole, and this difference indicates that this editor is the current typing focus: no matter where the mouse is you can type into this editor. A left-click on another editor will select that one as the typing focus, and to indicate that it is no longer the focus, this editor’s background will change to match the outliner:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image8.png)
+The white triangle in the lower-right corner of the editor (which can barely be seen in the printout of this document) can be dragged to resize the editor.
+
+Someone has done a poor job of indenting this method, so fix it by clicking to the left of the capital– I and deleting two spaces:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image9.png)
+The red and green buttons that just appeared indicate the text has been changed; it no longer reflects the source code of the real method. Hitting the red button will cancel the changes, while hitting the green button will accept them and change the method:
+
+![anExampleObject](http://handbook.selflanguage.org/4.5/_images/Pgm_Env_Image10.png)
+Self text editors will honor the cursor arrow keys, the copy, paste, and cut Sun keys, and many emacs-style control characters:
