@@ -1,4 +1,4 @@
-Downloaded the ircBot.self file from http://www.bluishcoder.co.nz/self/.  The instructions say "Copy to 'objects/applications' in the self directory", but in the world of Self 4.4 the location of objects/applications isn't clear.
+Downloaded the [ircBot.self](https://bluishcoder.co.nz/self/ircBot.self) file.  The instructions say "Copy to 'objects/applications' in the self directory", but in the world of Self 4.4 the location of objects/applications isn't clear.
 
 The instructions continued:
 
