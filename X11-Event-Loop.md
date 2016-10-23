@@ -8,4 +8,4 @@ The `handMorph` handles most of the event dispatching. [dispatchFrom](https://gi
 
 Given the X11 event, a call is made to [convert that to an `ui2Event`](https://github.com/russellallen/self/blob/4.5.0/objects/ui2/handMorph.self#L450), which is the Self abstract event. It checks for different types of events (mouse, keyboard, window, etc) and forwards them to objects that have previously registered as interested in the events. See [handleAndForward:To:](https://github.com/russellallen/self/blob/4.5.0/objects/ui2/handMorph.self#L622) in `handMorph` for details.
 
-The `worldMorph` calls `subscribeWindow` on initialization to subscribe to Window event types. This is how it actions X11 window events. When an event happens the `handMorph` will call `windowEvent:` in the subscribed `worldMorph`.
+The `worldMorph` calls `subscribeWindow` [on initialization](https://github.com/russellallen/self/blob/4.5.0/objects/ui2/worldMorph.self#L584) to subscribe to Window event types. This is how it actions X11 window events. When an event happens the `handMorph` will call `windowEvent:` in the subscribed `worldMorph`.
