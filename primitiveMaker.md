@@ -120,9 +120,11 @@ Some type conversion specs take additional data. The following expect a C pointe
 `bv` is short for byte vector and `cbv` for constant byte vector. These conversions do not copy the data. Do not use `cbv` if the underlying C routine writes to it. The `_len` suffixed routines operate like the `string_len` example given previously.
 
 The following expects a pointer type and a type seal to follow the spec name:
+
     proxy,            proxy_null,     
 
 The following expects an oop subclass to fllow the spec name (eg. byteVector, foreign, proxy, etc):
+
     oop,            
 
 The following expects the name of any C type which is big enough to store one of an int, float or pointer. 
