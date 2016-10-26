@@ -8,6 +8,6 @@ This is a wiki, not Wikipedia. It is not official documentation, but an ongoing 
 
 * [[Suggestions for Small Improvements]]
 * Josh Flowers has added his [[Thoughts On Creating The IRC Client|Thoughts On Creating The IRC Client (Day 1)]].
-* How the Self UI handles the [[X11 Event Loop]].
 * [[Self Projects and Libraries|Self Projects]]
-
+* How the Self UI handles the [[X11 Event Loop]].
+* Documentation on [[primitiveMaker]] - a tool for generating glue code to call C/C++ from Self.
