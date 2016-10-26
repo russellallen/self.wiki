@@ -97,12 +97,27 @@ The argument simple type conversion specs are:
     float,            double,             long_double,
     bool,             any_oop,
     smi,              unsigned_smi,
+
+String conversions copy the string:
+
     string,           string_len,     string_null,    string_len_null,
+
+`string_len` and `string_len_null` pass the string and the string length as arguments to the C function. Given the following template:
+
+    Foo withString: string_len_null = void call bar
+
+The calling Self code takes a single argument, a Self String. This calls a C function that has two arguments:
+
+    void bar(char* s, int len);
+
+The length is automatically computed and passed to the C function.
 
 Some type conversion specs take additional data. The following expect a C pointer type to follow the spec name:
 
     bv,               bv_len,         bv_null,        bv_len_null,
     cbv,              cbv_len,        cbv_null,       cbv_len_null,
+
+`bv` is short for byte vector and `cbv` for constant byte vector. These conversions do not copy the data. Do not use `cbv` if the underlying C routine writes to it. The `_len` suffixed routines operate like the `string_len` example given previously.
 
 The following expects a pointer type and a type seal to follow the spec name:
     proxy,            proxy_null,     
@@ -113,6 +128,21 @@ The following expects an oop subclass to fllow the spec name (eg. byteVector, fo
 The following expects the name of any C type which is big enough to store one of an int, float or pointer. 
 
     any
+
+The type conversion spec can also specify a class name that maps to a C/C++ structure or class. This is similar to using `proxy`. For example:
+
+    Display xftFontOpenOnScreen: int \
+                            Name: string \
+             = XftFont {xlib xftFont deadCopy} \
+                call XftFontOpenName canAWS
+
+and:
+
+         = proxy XftFont* XftFont_seal \
+             {xlib xftFont deadCopy} \
+             call XftFontOpenName canAWS
+
+The first specifies the class name, `XftFont`, whereas the second uses `proxy` which provides the pointer type and seal. They are equivalent. The `proxy` version can pass by value because you can explicitly state the type. 
 
 ### Return type conversion specs
 
@@ -152,6 +182,8 @@ A specific `int` is given as an argument for these. `specific_failure_int` fails
 
 ## Examples
 
+### Xlib
+
 The `xlib` template has the following:
 
     traits: traits xlib xVisualInfo
@@ -172,4 +204,25 @@ Creates a `visualID` method on the trait that returns the `visualid` field which
     XVisualInfo visualID: int = void setMember visualid
 
 Creates a `visualID:` method on the trait which sets the `visualid` field of the C struct.
+
+### Unix primitives
+
+An example of `bv` type conversion is reading data from a file using unix primitives:
+
+    void basicReadFile:  proxy_null int UnixFile_seal  \
+                    Into:  bv_len char* \
+                  Offset:  int \
+                   Count:  int \
+           = int_or_errno -1  call read_wrap passFailHandle
+
+This adds a `basicReadFile:Into:Offset:Count:` method to whatever trait was defined before it. The `Into:` argument is a `bv_len char*`. This is a byte vector that can be written too and is mapped to C as a `char*`. Because it is a `bv_len` the C routine is expected to take both a `char*` and `int` length arguments. This is the C definition from the [wrapper file](https://github.com/russellallen/self/blob/master/vm/src/unix/prims/unixPrims.cpp#L511):
+
+    int read_wrap(int fd, char *buf, int buf_len,
+                  int offset, int nbytes, void *FH) 
+
+Note the `buf` and `buf_len` arguments. This maps to the `Info:` argument in the Self call. The result is defined as an `int` but if the actual result is `-1' then this counts as a failure. The `passFailHandle` causes a last argument for a fail handler to be required that will get called when the result is `-1`. Two Self methods are created, one that takes the fail handler and one that doesn't. The first calls the second like:
+
+    basicReadFile: t0 Into: t1 Offset: t2 Count: t3 IfFail: [|:e| ^error: e].
+
+
 
