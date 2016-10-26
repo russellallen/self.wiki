@@ -80,4 +80,69 @@ The `<cname>` is the name of the C/C++ routine being called. It is omitted if th
 * `cannotFail` - the C routine cannot fail.
 * `passFailHandle` - pass a fail handler as the last argument.
 
+### Argument type conversion specs
 
+The argument type conversion specs used in templates define how Self arguments are converted to C/C++ types. The definitions for these are in [glueDefs.hh](https://github.com/russellallen/self/blob/master/vm/src/any/prims/glueDefs.hh#L1572).
+
+The argument simple type conversion specs are:
+
+    char,             signed_char,        unsigned_char,
+    short,            signed_short,       unsigned_short,
+    int,              signed_int,         unsigned_int,
+    long,             signed_long,        unsigned_long,
+    long_long,        signed_long_long,   unsigned_long_long,
+    float,            double,             long_double,
+    bool,             any_oop,
+    smi,              unsigned_smi,
+    string,           string_len,     string_null,    string_len_null,
+
+Some type conversion specs take additional data. The following expect a C pointer type to follow the spec name:
+
+    bv,               bv_len,         bv_null,        bv_len_null,
+    cbv,              cbv_len,        cbv_null,       cbv_len_null,
+
+The following expects a pointer type and a type seal to follow the spec name:
+    proxy,            proxy_null,     
+
+The following expects an oop subclass to fllow the spec name (eg. byteVector, foreign, proxy, etc):
+    oop,            
+
+The following expects the name of any C type which is big enough to store one of an int, float or pointer. 
+
+    any
+
+### Return type conversion specs
+
+The return type conversion specs define how a C/C++ value is converted into a Self object. The simple return type conversion specs are:
+
+    char,             signed_char,            unsigned_char,
+    short,            signed_short,           unsigned_short,
+    int,              signed_int,             unsigned_int,
+    long,             signed_long,            unsigned_long,
+    long_long,        signed_long_long,       unsigned_long_long,
+    float,            double,                 long_double,
+    void,             bool,                   oop,
+    smi,              string,                 
+
+The following takes an argument giving the return value that signals an error:
+
+    int_or_errno
+
+The following require a C pointer type and type seal to after the spec name:
+
+    proxy,            proxy_null,     proxy_or_errno
+
+`proxy_or_errno` takes an additional argument giving the return value that signals an error.
+
+The following require a C pointer type, type seal and argument count to follow the spec name:
+
+    fct_proxy,        fct_proxy_null,
+
+Both `proxy` and `fct_proxy` cause the glue code to take an additional argument, following the other arguments, that contains a dead proxy or dead function proxy to receive the new value and type seal.      
+
+The following expects the callee to return an `int`. 
+
+    specific_failure_int
+    specific_success_int
+
+A specific `int` is given as an argument for these. `specific_failure_int` fails the primitive if the result matches the second argument. `specific_success_int` fails the primitive if it does not match the second argument.
