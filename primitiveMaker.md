@@ -1,6 +1,6 @@
 [primitiveMaker](https://github.com/russellallen/self/blob/master/objects/glue/primitiveMaker.self) is a Self application used for adding primitives to Self. It reads a templates file and produces 'glue' code, C++ headers, stubs, and static data that can be linked into the Self VM and called via a primitive.
 
-## Examples
+## Usage
 
 Examples of use are in the [objects/glue](https://github.com/russellallen/self/tree/master/objects/glue) directory. The files suffixed with `Templates.Self` contain the primitiveMaker template. A template file is directly loaded as a script into Self to produce the glue code. For example:
 
@@ -66,11 +66,14 @@ The `<resultType>` is the result of the C routine being wrapped.
 
 `<type-of-prim>` can be:
 
-* `get[Member]`
-* `set[Member]`
-* `call[Member]`
-* `new`
-* `delete`
+* `get`
+* `getMember` - Return the named field of the C structure
+* `set`
+* `setMember` - Set the named field of the C structure
+* `call` - call a C function. The receiver is not passed to the function.
+* `callMember`
+* `new` - Create an object using operator new
+* `delete` - Delete an object using operator delete
 
 The `<cname>` is the name of the C/C++ routine being called. It is omitted if the `<type-of-prim>` is `new` or `delete`.
 
@@ -146,3 +149,27 @@ The following expects the callee to return an `int`.
     specific_success_int
 
 A specific `int` is given as an argument for these. `specific_failure_int` fails the primitive if the result matches the second argument. `specific_success_int` fails the primitive if it does not match the second argument.
+
+## Examples
+
+The `xlib` template has the following:
+
+    traits: traits xlib xVisualInfo
+      visibility: publicSlot
+       void new = XVisualInfo {xlib xVisualInfo deadCopy} new
+       XVisualInfo delete = void delete
+
+This maps an [XVisualInfo](https://linux.die.net/man/3/xvisualinfo) structure to Self code. Calling `xlib xVisualInfo new` creates a new instance, allocated from the C++ side using operator new. The `delete` member of the object calls the C++ operator delete.
+
+    XVisualInfo        visual = Visual {xlib visual deadCopy} getMember visual
+
+The C structure for `XVisualInfo` has a `visual` field of type `Visual*`. The template above defines a `visual` method on the Self object that gets the structure field (`getMember visual` does this). It is represented in Self as a `xlib visual`.
+
+    XVisualInfo      visualID = int getMember visualid
+
+Creates a `visualID` method on the trait that returns the `visualid` field which is a member of the `XVisualInfo` C structure of type `int`.
+
+    XVisualInfo visualID: int = void setMember visualid
+
+Creates a `visualID:` method on the trait which sets the `visualid` field of the C struct.
+
