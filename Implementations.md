@@ -20,7 +20,7 @@
 * JSelf - Self for the Java Virtual Machine by Diego Gómez Deck
   - https://web.archive.org/web/20080515215555/http://www.consultar.com/JSelf/ (the page is currently missing)
 
-* tinySelf1 http://www.merlintec.com/lsi/tiny.html by Jecel Assumpcao Jr
+* tinySelf 0 and 1 http://www.merlintec.com/lsi/tiny.html by Jecel Assumpcao Jr
   * a hand crafted parser in C capable of reading all Self 3.0 sources and a Self-in-Self testing a thread per object concurrency model, respectively
 
 
