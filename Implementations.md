@@ -41,7 +41,7 @@
 * Pooi Pooi is an object interpreter, which follows the model of prototype-based objects. 
   * https://github.com/Baltasarq/Pooi/
   * https://youtu.be/4hC6e28riR8
-  * https___jbgarcia_webs_uvigo_es/prys/pooi/ (warning about visiting this site https://github.com/Baltasarq/Pooi/issues/1 ) 
+  * https://jbgarcia.webs.uvigo.es/prys/pooi/ 
 
 * NewtonScript 
 * Io
