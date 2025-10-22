@@ -23,7 +23,7 @@ The template file needs to be of the form:
 
       template1
       template2
-      template3a \\
+      template3a \
       template3b
       ...
       templateN
