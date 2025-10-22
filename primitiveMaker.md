@@ -36,7 +36,7 @@ Within the template file lines starting with `//` are comments, and those with `
 
 Each template section in the template file contains the information for the generated wrapper. There are a few special templates.
 
-A `traits: <self-path>` template specifies the self traits object that will be the target of the _AddSlots for the wrappers. For example:
+A `traits: <self-path>` template specifies the self traits object that will be the target of the `_AddSlots` for the wrappers. For example:
 
     traits: traits xlib display
 
@@ -50,7 +50,7 @@ A `macroName: <macro-name>` template  specifies the base name of the macro that 
 
 This results in an `xlib_glue` C `#define` in the `xlib.primMaker.hh` file.
 
-A `glueLibaryName: <glue-library-name>` template specifies the library name of any glue code that needs to be linked in. The `xlib` code has an `xlib_glue.cpp` file that contains additional routines that need to be linked in to implement some of the `xlib` extension. This is noted in the template file with:
+A `glueLibraryName: <glue-library-name>` template specifies the library name of any glue code that needs to be linked in. The `xlib` code has an `xlib_glue.cpp` file that contains additional routines that need to be linked in to implement some of the `xlib` extension. This is noted in the template file with:
 
     glueLibraryName: xlib_glue.o
 
